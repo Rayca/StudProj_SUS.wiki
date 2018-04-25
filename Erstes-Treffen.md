@@ -1,1 +1,1 @@
-[Hier ist der Link zum PDF](      Plattform:Android Smartphone     Erfassung der einzelnen Tests in Studien     Aber auch einzelne Tests möglich     Rohdaten müssen auch nachher noch abgefragt werden können     Kategorien für Interfaces: mobile (Tablet/Smartphone), Web, Firmen intern, Desktop, global, Hardware, Sprachbasiertes System, Sonstige (um alle zusammenzufassen)--> Googeln!)
+[Link zum PDF](https://onedrive.live.com/?authkey=%21AKB8fXwpa15DE9k&cid=976C3F986E42FD11&id=976C3F986E42FD11%2165518&parId=976C3F986E42FD11%2165517&o=OneUp)
