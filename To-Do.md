@@ -5,7 +5,7 @@ Nächste Ziele:
    * Median und Mittelwert
    * Aplha
 * Activity für InterfaceTypAuswahl (Nach dem Start einer Studie)
-* Auswertungs Screen
+* Auswertungs-Screen -> Ergebnisse des Tests, Auswertung der Studie
 
 
 
