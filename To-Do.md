@@ -1,17 +1,22 @@
 Nächste Ziele:
-* Test-Activity mit Fragen füllen und Antworten in die DB schreiben
+
+* Studie erstellen und in der DB speichern können
+  *Studie in die DB zu schreiben (id, Name, Interfacetyp, AnzahlTests, Score-Studie, Kennzahlen)
+  * AnzahlTest auslesen
+  * Kennzahlen einzeln schreiben/lesen können
+* Kennzahlen-> Paper reinschauen
+* Test-Activity mit Fragen füllen und Antworten in die DB schreiben✔
 * Auswertung: 
    * Score
    * Median und Mittelwert
-   * Aplha
-* Activity für InterfaceTypAuswahl (Nach dem Start einer Studie)
+   * Alpha
+* Activity für InterfaceTypAuswahl (Nach dem Start einer Studie)✔
 * Auswertungs-Screen -> Ergebnisse des Tests, Auswertung der Studie
 
 
 
-* Erstellen der Datenbank ✔
+* Erstellen der Datenbank ✔r
 * Einzelene Test starten können und Werte in der DB speichern 
    * StartActivity erstellen ✔
    *  Button in der StartActivity, der eine neue TestActivity startet, in der der Test abläuft ✔
    * Test als TextView mit Frage und RadioButtons für die Antworten ✔
-
