@@ -1,7 +1,7 @@
 Nächste Ziele:
 
 * Studie erstellen und in der DB speichern können
-  *Studie in die DB zu schreiben (id, Name, Interfacetyp, AnzahlTests, Score-Studie, Kennzahlen)
+  * Studie in die DB zu schreiben (id, Name, Interfacetyp, AnzahlTests, Score-Studie, Kennzahlen)
   * AnzahlTest auslesen
   * Kennzahlen einzeln schreiben/lesen können
 * Kennzahlen-> Paper reinschauen
