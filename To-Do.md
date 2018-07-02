@@ -1,5 +1,17 @@
 Nächste Ziele:
 
+* Startscreen "Daten Ansehen" -> Diabled
+* Flouting Action Button (Fab) braucht Funktion -> Activity Test Starten
+                                                -> Daten (Studie_ID) mitschicken
+* Auswertungsscreen (studie) mit default werten füllen
+* Auswertungsscreen (einzelTest) eigene XML datei
+* Standartabweichung -> Studie
+  * Mittelwert und Median berechnen
+    * Cursor der dir alle Scores der Studie wiedergibt
+* Berechnung vom Score einzelner Test muss stimmen
+* Rohdaten der Einzelenen Test in einer Studie anzeigbar machen (eigene Seite?)
+* Endscreen
+
 * Studie erstellen und in der DB speichern können
   * Studie in die DB zu schreiben (id, Name, Interfacetyp, AnzahlTests, Score-Studie, Kennzahlen)
   * AnzahlTest auslesen
