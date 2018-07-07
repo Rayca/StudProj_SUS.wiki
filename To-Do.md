@@ -12,18 +12,18 @@ Nächste Ziele:
 * Rohdaten der Einzelenen Test in einer Studie anzeigbar machen (eigene Seite?)
 * Endscreen
 
-* Studie erstellen und in der DB speichern können
+* Studie erstellen und in der DB speichern können✔
   * Studie in die DB zu schreiben (id, Name, Interfacetyp, AnzahlTests, Score-Studie, Kennzahlen)
   * AnzahlTest auslesen
   * Kennzahlen einzeln schreiben/lesen können (Score, Median, Mittelwert, Alpha)
-* Kennzahlen-> Paper reinschauen
+* Kennzahlen-> Paper reinschauen ( thomas )
 * Test-Activity mit Fragen füllen und Antworten in die DB schreiben✔
 * Auswertung: 
-   * Score
+   * Score ( Thomas)
    * Median und Mittelwert
    * Alpha
 * Activity für InterfaceTypAuswahl (Nach dem Start einer Studie)✔
-* Auswertungs-Screen -> Ergebnisse des Tests, Auswertung der Studie
+* Auswertungs-Screen -> Ergebnisse des Tests, Auswertung der Studie(thomas)
 
 
 
