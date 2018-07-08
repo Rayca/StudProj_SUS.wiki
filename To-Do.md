@@ -15,29 +15,32 @@ Nächste Ziele:
 * Flouting Action Button (Fab) braucht Funktion -> Activity Test Starten (Jule)
                                                 -> Daten (Studie_ID) mitschicken
 * Auswertungsscreen (studie) mit default werten füllen (Jule)
-* Auswertungsscreen (einzelTest) eigene XML datei ✔
 * Standartabweichung -> Studie
   * Mittelwert und Median berechnen
     * Cursor der dir alle Scores der Studie wiedergibt
-* Berechnung vom Score einzelner Test muss stimmen (Andi) ✔
 * Rohdaten der Einzelenen Test in einer Studie anzeigbar machen (eigene Seite?)
-* Endscreen (Andi) ✔
+
 
 * Studie erstellen und in der DB speichern können✔
   * Studie in die DB zu schreiben (id, Name, Interfacetyp, AnzahlTests, Score-Studie, Kennzahlen)
   * AnzahlTest auslesen
   * Kennzahlen einzeln schreiben/lesen können (Score, Median, Mittelwert, Alpha)
 * Kennzahlen-> Paper reinschauen ( thomas )
-* Test-Activity mit Fragen füllen und Antworten in die DB schreiben✔
 * Auswertung: 
    * Score ( Thomas)
    * Median und Mittelwert
    * Alpha
-* Activity für InterfaceTypAuswahl (Nach dem Start einer Studie)✔
+
 * Auswertungs-Screen -> Ergebnisse des Tests, Auswertung der Studie(thomas)
 
+✔ Fertige Tasks ✔
 
 
+* Auswertungsscreen (einzelTest) eigene XML datei ✔
+* Berechnung vom Score einzelner Test muss stimmen (Andi) ✔
+* Endscreen (Andi) ✔
+* Test-Activity mit Fragen füllen und Antworten in die DB schreiben✔
+* Activity für InterfaceTypAuswahl (Nach dem Start einer Studie)✔
 * Erstellen der Datenbank ✔
 * Einzelene Test starten können und Werte in der DB speichern ✔
    * StartActivity erstellen ✔
