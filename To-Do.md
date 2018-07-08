@@ -1,6 +1,13 @@
 Nächste Ziele:
 
+*Daten aus der DB 
+* Daten zu einzelnem Test anzeigen können -> Neue Activity, in der man aus einer Liste einen Test auswählen kann und sich die Antworten anzeigen lassen kann
+* Berechnungen für die Kennzahlen der Studie einfügen
+* UI für den Auswertzngsscreen überarbeiten
+* Optionsmenu in Asuwertung hinzufügen
 * Den Namen der Studie auch anzeigen oben!
+
+
 * Startscreen "Daten Ansehen" -> Disabled (Jule)
 * Flouting Action Button (Fab) braucht Funktion -> Activity Test Starten (Jule)
                                                 -> Daten (Studie_ID) mitschicken
