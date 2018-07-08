@@ -19,9 +19,9 @@ Nächste Ziele:
 * Standartabweichung -> Studie
   * Mittelwert und Median berechnen
     * Cursor der dir alle Scores der Studie wiedergibt
-* Berechnung vom Score einzelner Test muss stimmen (Andi)✔
+* Berechnung vom Score einzelner Test muss stimmen (Andi) ✔
 * Rohdaten der Einzelenen Test in einer Studie anzeigbar machen (eigene Seite?)
-* Endscreen (Andi)
+* Endscreen (Andi) ✔
 
 * Studie erstellen und in der DB speichern können✔
   * Studie in die DB zu schreiben (id, Name, Interfacetyp, AnzahlTests, Score-Studie, Kennzahlen)
