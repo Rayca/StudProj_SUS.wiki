@@ -1,10 +1,10 @@
 Nächste Ziele:
 
-*Daten aus der DB 
+* Daten aus der DB in der AuswertungsActivity
 * Daten zu einzelnem Test anzeigen können -> Neue Activity, in der man aus einer Liste einen Test auswählen kann und sich die Antworten anzeigen lassen kann
 * Berechnungen für die Kennzahlen der Studie einfügen
 * UI für den Auswertzngsscreen überarbeiten
-* Optionsmenu in Asuwertung hinzufügen
+* Optionsmenu in Auswertung hinzufügen
 * Den Namen der Studie auch anzeigen oben!
 
 
