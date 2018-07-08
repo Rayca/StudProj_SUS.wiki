@@ -5,7 +5,7 @@ Nächste Ziele:
 * Flouting Action Button (Fab) braucht Funktion -> Activity Test Starten (Jule)
                                                 -> Daten (Studie_ID) mitschicken
 * Auswertungsscreen (studie) mit default werten füllen (Jule)
-* Auswertungsscreen (einzelTest) eigene XML datei
+* Auswertungsscreen (einzelTest) eigene XML datei ✔
 * Standartabweichung -> Studie
   * Mittelwert und Median berechnen
     * Cursor der dir alle Scores der Studie wiedergibt
