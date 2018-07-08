@@ -9,7 +9,7 @@ Nächste Ziele:
 * Standartabweichung -> Studie
   * Mittelwert und Median berechnen
     * Cursor der dir alle Scores der Studie wiedergibt
-* Berechnung vom Score einzelner Test muss stimmen
+* Berechnung vom Score einzelner Test muss stimmen (Andi)
 * Rohdaten der Einzelenen Test in einer Studie anzeigbar machen (eigene Seite?)
 * Endscreen
 
