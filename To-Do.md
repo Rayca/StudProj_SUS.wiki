@@ -33,9 +33,6 @@ Nächste Ziele:
 
 * Auswertungs-Screen -> Ergebnisse des Tests, Auswertung der Studie(thomas)
 
-✔ Fertige Tasks ✔
-
-
 * Auswertungsscreen (einzelTest) eigene XML datei ✔
 * Berechnung vom Score einzelner Test muss stimmen (Andi) ✔
 * Endscreen (Andi) ✔
@@ -46,3 +43,5 @@ Nächste Ziele:
    * StartActivity erstellen ✔
    *  Button in der StartActivity, der eine neue TestActivity startet, in der der Test abläuft ✔
    * Test als TextView mit Frage und RadioButtons für die Antworten ✔
+
+✔ Fertige Tasks ✔
