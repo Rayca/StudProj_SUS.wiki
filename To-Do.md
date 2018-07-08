@@ -11,10 +11,10 @@ Nächste Ziele:
 * Den Namen der Studie auch anzeigen oben!
 
 
-* Startscreen "Daten Ansehen" -> Disabled (Jule)
-* Flouting Action Button (Fab) braucht Funktion -> Activity Test Starten (Jule)
+* Startscreen "Daten Ansehen" -> Disabled ✔
+* Flouting Action Button (Fab) braucht Funktion -> Activity Test Starten✔
                                                 -> Daten (Studie_ID) mitschicken
-* Auswertungsscreen (studie) mit default werten füllen (Jule)
+* Auswertungsscreen (studie) mit default werten füllen✔
 * Standartabweichung -> Studie
   * Mittelwert und Median berechnen
     * Cursor der dir alle Scores der Studie wiedergibt
