@@ -11,7 +11,7 @@ Nächste Ziele:
     * Cursor der dir alle Scores der Studie wiedergibt
 * Berechnung vom Score einzelner Test muss stimmen (Andi)✔
 * Rohdaten der Einzelenen Test in einer Studie anzeigbar machen (eigene Seite?)
-* Endscreen
+* Endscreen (Andi)
 
 * Studie erstellen und in der DB speichern können✔
   * Studie in die DB zu schreiben (id, Name, Interfacetyp, AnzahlTests, Score-Studie, Kennzahlen)
