@@ -4,11 +4,11 @@ Nächste Ziele:
 
 * Button für statistische Auswertung erst ab 3 Test sinnvoll, vorher sollte sich ein Toast öffnen und darauf hinweisen, dass noch nicht genügend Tests gemacht wurden
 * Daten aus der DB in der AuswertungsActivity
-* Daten zu einzelnem Test anzeigen können -> Neue Activity, in der man aus einer Liste einen Test auswählen kann und sich die Antworten anzeigen lassen kann
+* Daten zu einzelnem Test anzeigen können -> Neue Activity, in der man aus einer Liste einen Test auswählen kann  und sich die Antworten anzeigen lassen kann
 * Berechnungen für die Kennzahlen der Studie einfügen
-* UI für den Auswertzngsscreen überarbeiten
+* UI für den Auswertzngsscreen überarbeiten ✔
 * Optionsmenu in Auswertung hinzufügen
-* Den Namen der Studie auch anzeigen oben!
+* Den Namen der Studie auch anzeigen oben! ✔
 
 
 * Startscreen "Daten Ansehen" -> Disabled ✔
