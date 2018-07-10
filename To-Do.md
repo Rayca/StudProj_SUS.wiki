@@ -13,7 +13,7 @@ Nächste Ziele:
 
 * Startscreen "Daten Ansehen" -> Disabled ✔
 * Flouting Action Button (Fab) braucht Funktion -> Activity Test Starten✔
-                                                -> Daten (Studie_ID) mitschicken
+                                                -> Daten (Studie_ID) mitschicken✔
 * Auswertungsscreen (studie) mit default werten füllen✔
 * Standartabweichung -> Studie
   * Mittelwert und Median berechnen
