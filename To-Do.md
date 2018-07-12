@@ -2,7 +2,7 @@ Nächste Ziele:
 
 Viele TODOs stehen direkt in Android Studios
 
-* Treffen Wallach ausmachen
+* Treffen Wallach ausmachen✔
 
 * Button für statistische Auswertung erst ab 3 Test sinnvoll, vorher sollte sich ein Toast öffnen und darauf hinweisen, dass noch nicht genügend Tests gemacht wurden
 * Daten aus der DB in der AuswertungsActivity
