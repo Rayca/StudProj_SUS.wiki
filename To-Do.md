@@ -1,4 +1,7 @@
 Nächste Ziele:
+
+* Mal kurz zusammen ein Flussdiagramm durch unsere App/Klassen erstellen 
+
  * Statistik, Subscales
 *Zurückbutton Häuschen Kriegen(Thomas)
 *FAB text (neue Test)
