@@ -1,9 +1,9 @@
 Nächste Ziele:
  * Statistik, Subscales
-*Zurückbutton Häuschen Kriegen
+*Zurückbutton Häuschen Kriegen(Thomas)
 *FAB text (neue Test)
 Viele TODOs stehen direkt in Android Studios
-*Options Menu Bauen
+*Options Menu Bauen(Thomas)
 
 * Treffen Wallach ausmachen✔
 
