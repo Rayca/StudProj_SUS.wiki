@@ -2,11 +2,11 @@ Nächste Ziele:
 
 * Auswerttungsseite eines einzelnen Tests (AuswertungTest) überarbeiten, ist noch komplett leer, (evtl mit der Activity zusammenlegen, die die Antworten zu einem einzelnen Test anzeigt)
 * AntwortenTestActivity aufhübschen 
-* "Statistik" auch als Punkt ins Optionsmenü
+* "Statistik" auch als Punkt ins Optionsmenü ✔
 * Einzelne Tests einer Studie zuordnen können (Studie aus der Liste auswählen)
 * Nach "Test hinzufügen" in der Studienauswertung sollte auch wieder die Auswertung der Studie angezeigt werden, sollte auch wieder die Auswertung der Studie angezeigt werden, oder die Auswertung des Tests muss sich besser von der Auswertung der Studie unterscheiden lassen 
 * App Icon erstellen 
-* Anzeige Anzahl Tests in Auswertung Studie immer noch komplett buggy 
+* Anzeige Anzahl Tests in Auswertung Studie immer noch komplett buggy ✔
 
 
 * Mal kurz zusammen ein Flussdiagramm durch unsere App/Klassen erstellen 
