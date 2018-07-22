@@ -1,6 +1,7 @@
 Nächste Ziele:
 
-* Auswerttungsseite eines einzelnen Tests (AuswertungTest) überarbeiten, ist noch komplett leer, (evtl mit der Activity zusammenlegen, die die Antworten zu einem einzelnen Test anzeigt)
+* Berechneter Score und Kennzahlen der Studie in die DB schreiben
+* Auswertungsseite eines einzelnen Tests (AuswertungTest) überarbeiten, ist noch komplett leer, (evtl mit der Activity zusammenlegen, die die Antworten zu einem einzelnen Test anzeigt)
 * AntwortenTestActivity aufhübschen 
 * "Statistik" auch als Punkt ins Optionsmenü ✔
 * Einzelne Tests einer Studie zuordnen können (Studie aus der Liste auswählen)
